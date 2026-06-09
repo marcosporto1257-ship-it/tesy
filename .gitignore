@@ -1,0 +1,10 @@
+.next/
+node_modules/
+.npm-cache/
+.env.local
+data/database.json
+*.log
+deploy/
+*.zip
+data/*.tmp
+database.json
